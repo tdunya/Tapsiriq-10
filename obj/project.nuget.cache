@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "xIXGowz6Ly4=",
+  "success": true,
+  "projectFilePath": "/Users/tuncaydunyamaliyev/Desktop/HW 10/WebApplication11.csproj",
+  "expectedPackageFiles": [
+    "/Users/tuncaydunyamaliyev/.nuget/packages/system.configuration.configurationmanager/10.0.7/system.configuration.configurationmanager.10.0.7.nupkg.sha512",
+    "/Users/tuncaydunyamaliyev/.nuget/packages/system.data.oledb/10.0.7/system.data.oledb.10.0.7.nupkg.sha512",
+    "/Users/tuncaydunyamaliyev/.nuget/packages/system.diagnostics.performancecounter/10.0.7/system.diagnostics.performancecounter.10.0.7.nupkg.sha512",
+    "/Users/tuncaydunyamaliyev/.nuget/packages/system.security.cryptography.protecteddata/10.0.7/system.security.cryptography.protecteddata.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
